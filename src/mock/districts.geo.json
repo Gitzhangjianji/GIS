@@ -1,0 +1,138 @@
+{
+  "type": "FeatureCollection",
+  "name": "xiamenDistrictsMock",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "adcode": "350203",
+        "name": "思明区",
+        "cases": 128,
+        "hospitals": 14,
+        "beds": 6200
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [118.072, 24.435],
+            [118.175, 24.432],
+            [118.178, 24.498],
+            [118.075, 24.5],
+            [118.072, 24.435]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "adcode": "350206",
+        "name": "湖里区",
+        "cases": 96,
+        "hospitals": 10,
+        "beds": 4300
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [118.075, 24.5],
+            [118.198, 24.498],
+            [118.205, 24.555],
+            [118.08, 24.558],
+            [118.075, 24.5]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "adcode": "350205",
+        "name": "海沧区",
+        "cases": 54,
+        "hospitals": 6,
+        "beds": 2400
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [117.945, 24.43],
+            [118.06, 24.432],
+            [118.062, 24.548],
+            [117.95, 24.552],
+            [117.945, 24.43]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "adcode": "350211",
+        "name": "集美区",
+        "cases": 73,
+        "hospitals": 7,
+        "beds": 3100
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [118.045, 24.558],
+            [118.155, 24.556],
+            [118.158, 24.66],
+            [118.048, 24.662],
+            [118.045, 24.558]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "adcode": "350212",
+        "name": "同安区",
+        "cases": 88,
+        "hospitals": 8,
+        "beds": 3600
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [118.03, 24.662],
+            [118.225, 24.66],
+            [118.23, 24.855],
+            [118.035, 24.858],
+            [118.03, 24.662]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "adcode": "350213",
+        "name": "翔安区",
+        "cases": 41,
+        "hospitals": 4,
+        "beds": 1700
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [118.165, 24.545],
+            [118.335, 24.548],
+            [118.338, 24.66],
+            [118.168, 24.662],
+            [118.165, 24.545]
+          ]
+        ]
+      }
+    }
+  ]
+}
